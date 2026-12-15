@@ -2,6 +2,12 @@
 
 Root instructions and **repo-wide non-regression invariants** for Scriba (Python 3 + PyTorch + Hugging Face Transformers; handwritten text recognition sandbox). Shared terminology, repository map, everyday workflows, and the only full documentation-ownership map live in `README.md`; `docs/` classification and task routes live in `docs/README.md`.
 
+## Related
+
+- `README.md`: terminology, repository map, everyday workflow, and the full documentation-ownership map.
+- `docs/`: contracts, procedures, guides, and implementation notes; enter through `docs/README.md`.
+- `skills/`: portable task procedures (none yet); check triggers as described in Documentation & Skills below.
+
 ## Commands
 
 There is no test suite yet. Run the syntax check before handoff:
@@ -16,7 +22,7 @@ cd scripts && bash download_dataset.sh                   # Download dataset (nee
 
 ### Always
 
-- Read `README.md` (Terminology, Repository Map, Documentation ownership) and `docs/README.md` before editing; check `HANDOFF.md` and `git status --short` when resuming work.
+- **Enter through the indexes first (unconditional)**: before any non-trivial task, do both steps in Documentation & Skills (`docs/README.md` routes, `skills/` triggers) and read `README.md` (Terminology, Repository Map, Documentation ownership). When resuming work, read `HANDOFF.md` and check `git status --short`.
 - Check `docs/design/target-layout-design.md` before adding folders or modules, and keep new code consistent with that layout.
 - Keep documentation coherent as a whole: when editing any doc, read surrounding sections to prevent contradictions or duplication.
 - Review your diff and run the syntax check before finishing; report what was verified and what was not.
@@ -35,7 +41,12 @@ cd scripts && bash download_dataset.sh                   # Download dataset (nee
 
 ## Documentation & Skills
 
-`docs/` contains repo-specific procedures (`workflows/`) and design rationale (`design/`); other categories (`specs/`, `rules/`, `guide/`, `templates/`, `tech/`, `agents/`) are created only when they have content. Use `docs/README.md` to find the relevant document before editing. There is no `skills/` folder.
+This file holds no task-to-document routes: they live in one place so they can grow without growing this file. No agent loads these folders automatically, so before any non-trivial task:
+
+1. **`docs/`**: read `docs/README.md` and open every document it routes the task to. To add a route, edit `docs/README.md`, not this file.
+2. **`skills/`**: this repo has none yet. Once added, list triggers with `grep -H '^description:' skills/*/SKILL.md`; when a description's `Use when ...` matches, read that `SKILL.md` in full and follow it.
+
+Repo-specific procedures go in `docs/workflows/`; portable, self-contained ones go in `skills/` (placement rules in `docs/README.md`).
 
 ## Repo-wide non-regression invariants
 
