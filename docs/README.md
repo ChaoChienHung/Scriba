@@ -7,14 +7,14 @@ This page maps `docs/` by purpose and routes each task to its starting documents
 - Before editing docs: read the surrounding context of affected docs and the Documentation ownership map in the root `README.md`; keep one home per fact and link elsewhere.
 - After a change that affects folders, commands, data layout, or workflows: update the doc that owns it (Repository Map in `README.md`, this page, or the matching file below).
 - Before downloading data: follow `workflows/dataset-download-workflow.md`.
-- Before adding folders or modules: check `design/target-layout-design.md` for the planned layout.
+- Before adding folders or modules: check `design/target-layout-design.md` for the reasons behind the layout.
 
 ## Feature navigation
 
 | Feature / scope | Main folders | Start reading |
 | --- | --- | --- |
-| Dataset | `scripts/`, `data/` | [workflows/dataset-download-workflow.md](workflows/dataset-download-workflow.md) |
-| Models and training | `models/`, `training/`, `config/` | [design/target-layout-design.md](design/target-layout-design.md) |
+| Dataset | `scripts/`, `experiments/data/` | [workflows/dataset-download-workflow.md](workflows/dataset-download-workflow.md) |
+| Models and training | `experiments/`, `app/` | [design/target-layout-design.md](design/target-layout-design.md) |
 
 ## Classification & placement rules
 

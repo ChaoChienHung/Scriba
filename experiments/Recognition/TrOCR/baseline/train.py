@@ -1,9 +1,9 @@
 import os
 import torch
-from config import Settings
+from core.config import Settings
 from datetime import datetime
-from metrics import compute_metrics
-from dataset import HandwritingDataset
+from .metrics import compute_metrics
+from .dataset import HandwritingDataset
 from transformers import Seq2SeqTrainer, Seq2SeqTrainingArguments
 from transformers import VisionEncoderDecoderModel, TrOCRProcessor
 
@@ -14,7 +14,7 @@ CURRENT_TIME = datetime.now()
 
 # Load Pretrained TrOCR
 # ---------------------
-processor = TrOCRProcessor.from_pretrained("microsoft/trocr-base-handwritten", cache_dir="../cache/model")
+processor = TrOCRProcessor.from_pretrained("microsoft/trocr-base-handwritten", cache_dir=setting.cache_model_path)
 model = VisionEncoderDecoderModel.from_pretrained("microsoft/trocr-base-handwritten")
 
 # Check GPU Existence

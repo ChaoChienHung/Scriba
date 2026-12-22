@@ -1,0 +1,6 @@
+{
+  "nodes": {
+    "text": { "use": "Recognition/TrOCR/baseline", "model": "microsoft/trocr-base-handwritten" }
+  },
+  "output": "text"
+}

@@ -14,7 +14,7 @@ curl -L -o ./handwriting-data.zip https://www.kaggle.com/api/v1/datasets/downloa
 
 # Unzip Dataset
 # -------------
-unzip -o ./handwriting-data.zip -d ../data/raw/landlord/
+unzip -o ./handwriting-data.zip -d ../experiments/data/raw/landlord/
 
 # Remove the Zip File
 # -------------------
@@ -23,21 +23,21 @@ rm ./handwriting-data.zip
 
 # Organize Folders and Files
 # --------------------------
-mkdir ../data/raw/landlord/test/images
-mkdir ../data/raw/landlord/train/images
-mkdir ../data/raw/landlord/validation/images
+mkdir ../experiments/data/raw/landlord/test/images
+mkdir ../experiments/data/raw/landlord/train/images
+mkdir ../experiments/data/raw/landlord/validation/images
 
-mv ../data/raw/landlord/test_v2/test ../data/raw/landlord/test/images/
-mv ../data/raw/landlord/train_v2/train ../data/raw/landlord/train/images/
-mv ../data/raw/landlord/validation_v2/validation ../data/raw/landlord/validation/images
+mv ../experiments/data/raw/landlord/test_v2/test ../experiments/data/raw/landlord/test/images/
+mv ../experiments/data/raw/landlord/train_v2/train ../experiments/data/raw/landlord/train/images/
+mv ../experiments/data/raw/landlord/validation_v2/validation ../experiments/data/raw/landlord/validation/images
 
-rm -rf ../data/raw/landlord/test_v2
-rm -rf ../data/raw/landlord/train_v2
-rm -rf ../data/raw/landlord/validation_v2
+rm -rf ../experiments/data/raw/landlord/test_v2
+rm -rf ../experiments/data/raw/landlord/train_v2
+rm -rf ../experiments/data/raw/landlord/validation_v2
 
-mv ../data/raw/landlord/written_name_test_v2.csv ../data/raw/landlord/test/label.csv
-mv ../data/raw/landlord/written_name_train_v2.csv ../data/raw/landlord/train/label.csv
-mv ../data/raw/landlord/written_name_validation_v2.csv ../data/raw/landlord/validation/label.csv
+mv ../experiments/data/raw/landlord/written_name_test_v2.csv ../experiments/data/raw/landlord/test/label.csv
+mv ../experiments/data/raw/landlord/written_name_train_v2.csv ../experiments/data/raw/landlord/train/label.csv
+mv ../experiments/data/raw/landlord/written_name_validation_v2.csv ../experiments/data/raw/landlord/validation/label.csv
 
 # ----------------------------------------------------------------------
 # Note:

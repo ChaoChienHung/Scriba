@@ -2,9 +2,9 @@
 
 ## Snapshot
 
-- Updated: 2026-12-02. Branch: `main`.
-- Stopping point: documentation restructured to the portable documentation paradigm (root `AGENTS.md`, `HANDOFF.md`, `TODO.md`, `REVIEW.md`; `docs/` with `design/` and `workflows/`). Syntax check passes. No code changed.
-- Working tree: clean after the docs commit. Verify with `git status --short`; this handoff may be stale.
+- Updated: 2026-12-22. Branch: `main`.
+- Stopping point: repository split into `experiments/` (compare methods) and `app/` (use the chosen one). Unit tests pass; no real model has been run.
+- Working tree: check with `git status --short`; the restructure may still be uncommitted.
 
 ## In-progress work
 
