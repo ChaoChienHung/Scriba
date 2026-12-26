@@ -31,6 +31,7 @@ This page maps `docs/` by purpose and routes each task to its starting documents
 | `tech/` (no suffix) | Which technologies are used and how they are implemented now | Descriptive |
 | `agents/` | Portable agent guardrails, Evals, workflows, failure log | Per file; not set up yet |
 | `miscellaneous/` | Anything that fits none of the above | — |
+| `local/` | Private or machine-only notes and drafts | Not binding; ignored by Git, and committed docs never link here |
 
 Placement rules:
 

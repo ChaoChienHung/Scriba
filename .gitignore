@@ -12,3 +12,6 @@ experiments/**/runs/*/*
 experiments/cache/
 experiments/data/raw/
 experiments/data/processed/
+
+# Private or machine-only notes
+/docs/local/
